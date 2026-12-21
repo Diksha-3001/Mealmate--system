@@ -1,2 +1,2 @@
 # Mealmate--system
-Mealmate - online food odering system
+Mealmate - online food odering
